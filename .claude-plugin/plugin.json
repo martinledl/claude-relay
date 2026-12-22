@@ -1,0 +1,10 @@
+{
+  "name": "relay",
+  "version": "0.1.0",
+  "description": "Hand work between Claude Code sessions, and run each task on the cheapest model that can do it.",
+  "author": { "name": "Martin Lédl", "url": "https://github.com/martinledl" },
+  "homepage": "https://github.com/martinledl/claude-relay",
+  "repository": "https://github.com/martinledl/claude-relay",
+  "license": "MIT",
+  "keywords": ["handoff", "resume", "session", "model-routing", "planning", "tokens"]
+}

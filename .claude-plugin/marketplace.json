@@ -1,0 +1,13 @@
+{
+  "name": "martinledl",
+  "description": "Claude Code plugins by Martin Lédl",
+  "owner": { "name": "Martin Lédl", "url": "https://github.com/martinledl" },
+  "plugins": [
+    {
+      "name": "relay",
+      "description": "Hand work between Claude Code sessions, and run each task on the cheapest model that can do it.",
+      "source": "./",
+      "category": "productivity"
+    }
+  ]
+}
